@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App | Abdullah Mustafa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="weather-bg weather-bg--default">
+
+  <main class="weather-app">
+    <!-- Header -->
+    <header class="weather-app__header">
+      <div class="weather-app__brand">
+        <span class="weather-app__logo">🌤️</span>
+        <h1 class="weather-app__title">Weather</h1>
+      </div>
+
+      <div class="weather-app__actions">
+        <button class="icon-btn js-unit-toggle" aria-label="Toggle temperature unit">
+          <span class="js-unit-label">°C</span>
+        </button>
+        <button class="icon-btn js-theme-toggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Search -->
+    <form class="weather-search js-search-form" autocomplete="off">
+      <input
+        type="text"
+        class="weather-search__input js-search-input"
+        placeholder="Search city (e.g. Cairo, London)..."
+        aria-label="Search city"
+      />
+      <button type="button" class="weather-search__geo js-geo-btn" title="Use my location" aria-label="Use my location">
+        📍
+      </button>
+      <button type="submit" class="weather-search__btn">Search</button>
+    </form>
+
+    <!-- Error -->
+    <div class="weather-error js-error" role="alert"></div>
+
+    <!-- Skeleton Loader -->
+    <div class="weather-skeleton js-skeleton">
+      <div class="skeleton skeleton--title"></div>
+      <div class="skeleton skeleton--temp"></div>
+      <div class="skeleton skeleton--row"></div>
+      <div class="skeleton skeleton--cards"></div>
+    </div>
+
+    <!-- Content -->
+    <section class="weather-content js-content" hidden>
+      <div class="current-weather">
+        <div class="current-weather__main">
+          <h2 class="current-weather__city js-city">—</h2>
+          <p class="current-weather__date js-date">—</p>
+          <div class="current-weather__temp-row">
+            <span class="current-weather__icon js-current-icon">🌤️</span>
+            <span class="current-weather__temp js-current-temp">--°</span>
+          </div>
+          <p class="current-weather__desc js-current-desc">—</p>
+        </div>
+
+        <div class="current-weather__details">
+          <div class="detail-card">
+            <span class="detail-card__label">Feels Like</span>
+            <span class="detail-card__value js-feels-like">--°</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-card__label">Humidity</span>
+            <span class="detail-card__value js-humidity">--%</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-card__label">Wind</span>
+            <span class="detail-card__value js-wind">-- km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="forecast">
+        <h3 class="forecast__title">5-Day Forecast</h3>
+        <div class="forecast__grid js-forecast-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
