@@ -4,7 +4,6 @@ A modern, responsive weather application built with vanilla HTML, CSS, and JavaS
 
 ## 🔗 Live Demo
 👉 [View Live App](https://weather-app.abdullah10291029384756.workers.dev/)
-![Todo App Preview](./preview.png)
 
 ## ✨ Features
 - 🔍 Search weather by city name
